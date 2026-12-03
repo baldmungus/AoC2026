@@ -2,7 +2,7 @@
 #include <string.h>
 
 int main(){
-  char *file_name = "./inputs/inputs_1.txt";
+  char *file_name = "../inputs/inputs_1.txt";
   FILE *in_file = fopen(file_name, "r"); 
   
   int c;
